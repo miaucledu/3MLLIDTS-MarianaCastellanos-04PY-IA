@@ -1,0 +1,8 @@
+---- Nuevo Registro ----
+Nombres: lany
+Apellidos: caste
+Edad: 16 anos
+Estatura: 1.65
+Telefono: 987654
+Genero: Mujer
+
